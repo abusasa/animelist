@@ -2299,6 +2299,28 @@
       ],
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b20605-k665mVkSug8D.jpg",
       "posterSource": "AniList API"
+    },
+    {
+      "id": "anime-124",
+      "number": 117,
+      "category": "anime",
+      "title": "Ночь дурака",
+      "origTitle": "Fool Night",
+      "studio": "Shaft, Sunrise",
+      "year": 2026,
+      "episodes": 12,
+      "rewatch": 1,
+      "rating": 0,
+      "date": "2026-12-03",
+      "note": "Короче, зацепил с первой серии прям",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "posterSource": "AniList API"
     }
   ]
 }
