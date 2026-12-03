@@ -2321,6 +2321,26 @@
       ],
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
       "posterSource": "AniList API"
+    },
+    {
+      "id": "anime-125",
+      "number": 118,
+      "category": "anime",
+      "title": "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры",
+      "origTitle": "The Exiled Heavy Knight Knows How to Game the System",
+      "studio": "GoHands",
+      "year": 2026,
+      "episodes": 13,
+      "rewatch": 1,
+      "rating": 0,
+      "date": "2026-12-03",
+      "note": "",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
+      "posterSource": "AniList API"
     }
   ]
 }
