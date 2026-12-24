@@ -2330,16 +2330,36 @@
       "origTitle": "The Exiled Heavy Knight Knows How to Game the System",
       "studio": "GoHands",
       "year": 2026,
-      "episodes": 22,
+      "episodes": 25,
       "rewatch": 1,
       "rating": 0,
-      "date": "2026-12-08",
-      "note": "",
+      "date": "2026-12-24",
+      "note": "Закончилось на интересном моменте",
       "genres": [
         "Action",
         "Fantasy"
       ],
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
+      "posterSource": "AniList API"
+    },
+    {
+      "id": "anime-126",
+      "number": 119,
+      "category": "anime",
+      "title": "Свадьба светлячков",
+      "origTitle": "Hotaru no Yomeiri",
+      "studio": "david production",
+      "year": 2026,
+      "episodes": 11,
+      "rewatch": 1,
+      "rating": 0,
+      "date": "2026-12-24",
+      "note": "Закончилось на интересном моменте",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "posterSource": "AniList API"
     }
   ]
