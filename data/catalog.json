@@ -2361,22 +2361,6 @@
       ],
       "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
       "posterSource": "AniList API"
-    },
-    {
-      "id": "anime-my3jk0z6",
-      "number": 120,
-      "category": "anime",
-      "title": "asdsad",
-      "studio": "asddsadas",
-      "year": null,
-      "episodes": 67,
-      "rewatch": 67,
-      "rating": 1,
-      "date": "2026-12-25",
-      "note": "sadasdasdas",
-      "genres": [],
-      "poster": "",
-      "posterSource": "Manual"
     }
   ]
 }
